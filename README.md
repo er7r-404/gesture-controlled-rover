@@ -8,7 +8,11 @@ A hand-tilt controller that steers a rover in real time — no joystick, no app.
 
 ### Demo
 
-*(Video embed — see the upload guide below for how to add this in 30 seconds once the repo is on GitHub)*
+
+
+https://github.com/user-attachments/assets/ef3ba426-954c-46db-8e09-0718415d1c18
+
+
 
 ## How it works
 
@@ -91,7 +95,11 @@ There are two ESP32s, each running its own sketch:
 
 There's an easter egg — holding the button on the sensor unit triggers a dance routine that plays the Mario theme through the buzzer while twitching the motors.
 
-*(Video embed — see the upload guide below)*
+
+
+https://github.com/user-attachments/assets/09b05a68-142e-43a3-a9a1-0ed44f4364a0
+
+
 
 ## Future work
 
@@ -106,4 +114,4 @@ This was built as a personal embedded systems project to get hands-on with ESP-N
 
 ## Author
 
-Shreyas — EEE student, National Institute of Technology Warangal.
+Shreyas RG — EEE student, National Institute of Technology Warangal.
